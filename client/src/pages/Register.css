@@ -1,0 +1,112 @@
+/* Register.css - Modern dark themed register form with animation */
+
+@import url('./Login.css');
+
+.register-container {
+  min-height: 100vh;
+  min-width: 100vw;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #232526 0%, #414345 100%);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.register-form {
+  background: rgba(34, 34, 34, 0.95);
+  padding: 2.5rem 2rem;
+  border-radius: 1.2rem;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  display: flex;
+  flex-direction: column;
+  width: 370px;
+  max-width: 95vw;
+  animation: fadeIn 1s cubic-bezier(0.4,0,0.2,1);
+  align-items: stretch;
+  justify-content: center;
+}
+
+.register-title {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.register-form form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.register-form label {
+  color: #bdbdbd;
+  font-weight: 600;
+  margin-bottom: 0.15rem;
+  margin-left: 2px;
+  text-align: left;
+}
+
+.register-form input {
+  padding: 0.6rem 1rem;
+  margin-bottom: 0.7rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: #2c2c2c;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  outline: none;
+  transition: background 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.register-form input:focus {
+  background: #383838;
+}
+
+.register-form button {
+  background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.7rem 0;
+  cursor: pointer;
+  margin-top: 0.3rem;
+  margin-bottom: 0.7rem;
+  box-shadow: 0 4px 14px 0 rgba(67,206,162,0.25);
+  transition: transform 0.15s, box-shadow 0.15s;
+  width: 100%;
+  display: block;
+}
+
+.register-form button:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 8px 24px 0 rgba(67,206,162,0.35);
+}
+
+.register-form .register-link {
+  color: #43cea2;
+  text-align: center;
+  display: block;
+  margin-top: 0.3rem;
+  margin-bottom: 0.2rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+  position: relative;
+  z-index: 2;
+}
+
+.register-form .register-link:hover {
+  color: #fff;
+}
