@@ -1,6 +1,9 @@
 
+
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
+import InputField from "../components/InputField";
+import Button from "../components/Button";
 import "./Login.css";
 
 export default function Login() {
@@ -46,7 +49,7 @@ export default function Login() {
         <div className="login-title">Login</div>
         <form onSubmit={handleSubmit}>
           <label htmlFor="username">Username</label>
-          <input
+          <InputField
             id="username"
             name="username"
             placeholder="Username"
@@ -55,7 +58,7 @@ export default function Login() {
             required
           />
           <label htmlFor="password">Password</label>
-          <input
+          <InputField
             id="password"
             type="password"
             name="password"
@@ -65,7 +68,7 @@ export default function Login() {
             required
           />
           {error && <div style={{ color: '#ff4d4f', marginBottom: '1rem', textAlign: 'center', fontWeight: 600 }}>{error}</div>}
-          <button type="submit">Login</button>
+          <Button type="submit">Login</Button>
         </form>
         <a className="login-link" href="/register">Don't have an account? Register</a>
       </div>
